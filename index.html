@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EL Creative Design – Digital Products</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&family=Exo+2:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+
+  <!-- PARTICLES BACKGROUND -->
+  <div id="particles"></div>
+
+  <!-- NAVIGATION -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <div class="nav-logo">
+        <img src="logo.png" alt="EL Creative Design Logo" id="nav-logo-img" />
+        <span class="nav-brand">EL Creative Design</span>
+      </div>
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#home" class="nav-link">Home</a></li>
+        <li><a href="#packages" class="nav-link">Packages</a></li>
+        <li><a href="#vip" class="nav-link">VIP Room</a></li>
+        <li><a href="#reseller" class="nav-link">Reseller</a></li>
+        <li><a href="#faq" class="nav-link">FAQ</a></li>
+        <li><a href="#payment" class="nav-link">Payment</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+        <li><a href="https://www.facebook.com/share/129pTHh8URj/" target="_blank" class="nav-fb"><i class="fab fa-facebook-f"></i> Facebook</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <div class="hero-logo-wrap">
+        <img src="logo.png" alt="EL Creative Design" class="hero-logo" />
+      </div>
+      <h1 class="hero-title">
+        <span class="gradient-text">EL Creative Design</span>
+      </h1>
+      <p class="hero-subtitle">Premium Digital Products &amp; Creative Assets</p>
+      <p class="hero-tagline">Affordable. Lifetime Access. Professional Quality.</p>
+      <div class="hero-cta">
+        <a href="#packages" class="btn btn-primary">
+          <i class="fas fa-box-open"></i> Explore Packages
+        </a>
+        <a href="https://www.facebook.com/share/129pTHh8URj/" target="_blank" class="btn btn-outline">
+          <i class="fab fa-facebook-f"></i> Visit Facebook Page
+        </a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span></span>
+    </div>
+  </section>
+
+  <!-- PACKAGES SECTION -->
+  <section id="packages" class="section packages-section">
+    <div class="section-header">
+      <h2 class="section-title">Our <span class="gradient-text">Packages</span></h2>
+      <p class="section-sub">Choose the perfect package for your needs</p>
+    </div>
+
+    <div class="packages-grid">
+
+      <!-- PACKAGE 1 -->
+      <div class="package-card" data-package="1">
+        <div class="package-badge">Most Popular</div>
+        <div class="package-icon"><i class="fas fa-layer-group"></i></div>
+        <h3 class="package-name">Package 1</h3>
+        <p class="package-desc">The Ultimate All-in-One Digital Collection</p>
+        <ul class="package-features">
+          <li><i class="fas fa-check-circle"></i> Software Collection</li>
+          <li><i class="fas fa-check-circle"></i> Karaoke Collection</li>
+          <li><i class="fas fa-check-circle"></i> Android Games (Modded)</li>
+          <li><i class="fas fa-check-circle"></i> Anime Collection</li>
+          <li><i class="fas fa-check-circle"></i> PC Games</li>
+          <li><i class="fas fa-check-circle"></i> Game House &amp; Popcap Games</li>
+          <li><i class="fas fa-check-circle"></i> Android Apps (Modded)</li>
+          <li><i class="fas fa-check-circle"></i> Ebook Collection</li>
+          <li><i class="fas fa-check-circle"></i> Movies Collection</li>
+          <li><i class="fas fa-check-circle"></i> ELCD Ultimate Courses</li>
+          <li><i class="fas fa-check-circle"></i> Editing Assets &amp; Templates</li>
+        </ul>
+        <button class="btn btn-primary btn-full" onclick="openPackage1Modal()">
+          <i class="fas fa-eye"></i> View Contents
+        </button>
+      </div>
+
+      <!-- PACKAGE 2 -->
+      <div class="package-card" data-package="2">
+        <div class="package-icon"><i class="fas fa-play-circle"></i></div>
+        <h3 class="package-name">Package 2</h3>
+        <p class="package-desc">All-in-One Streaming App</p>
+        <ul class="package-features">
+          <li><i class="fas fa-check-circle"></i> Disney+ • Netflix • HBO</li>
+          <li><i class="fas fa-check-circle"></i> Paramount+ • Fox • Apple TV+</li>
+          <li><i class="fas fa-check-circle"></i> Marvel • Pixar • Prime Video</li>
+          <li><i class="fas fa-check-circle"></i> Hulu • AMC • Warner Bros</li>
+          <li><i class="fas fa-check-circle"></i> DreamWorks • DC Entertainment</li>
+          <li><i class="fas fa-check-circle"></i> Full HD Movies &amp; Shows</li>
+          <li><i class="fas fa-check-circle"></i> Android, PC &amp; TV Compatible</li>
+        </ul>
+        <div class="package-btns">
+          <a href="https://drive.google.com/drive/folders/1spwbeRWnd0cjjGIngKAImfb0Ch9ZSjIu" target="_blank" class="btn btn-outline btn-full">
+            <i class="fas fa-video"></i> Video Sample
+          </a>
+          <a href="https://drive.google.com/file/d/1EX9vRg2ypfa9Np89qMgjsDXp_4ck8yB2/view?usp=drive_link" target="_blank" class="btn btn-primary btn-full">
+            <i class="fas fa-unlock-alt"></i> Access Here
+          </a>
+        </div>
+      </div>
+
+      <!-- PACKAGE 3 -->
+      <div class="package-card" data-package="3">
+        <div class="package-icon"><i class="fas fa-film"></i></div>
+        <h3 class="package-name">Package 3</h3>
+        <p class="package-desc">Mega Reels Bundle – Social Media Growth</p>
+        <ul class="package-features">
+          <li><i class="fas fa-check-circle"></i> 700+ AI English Reels Shorts</li>
+          <li><i class="fas fa-check-circle"></i> 500+ Animation Motivation Videos</li>
+          <li><i class="fas fa-check-circle"></i> 9K+ Art &amp; Craft Reels</li>
+          <li><i class="fas fa-check-circle"></i> 2500+ Mega Car Reels</li>
+          <li><i class="fas fa-check-circle"></i> 2200+ Gym &amp; Fitness Reels</li>
+          <li><i class="fas fa-check-circle"></i> 3700+ Canva Editable Posts</li>
+          <li><i class="fas fa-check-circle"></i> All-in-One YouTuber Kit</li>
+        </ul>
+        <div class="package-btns">
+          <a href="https://drive.google.com/drive/folders/1DmjeY1GQFPVWInXa6Ig8_v5x2StOWBAA" target="_blank" class="btn btn-outline btn-full">
+            <i class="fas fa-images"></i> Image Sample
+          </a>
+          <a href="https://drive.google.com/file/d/1cWUh2u-DQ6r_5JvHTQSEMoNNKXfNW7iD/view?usp=drive_link" target="_blank" class="btn btn-primary btn-full">
+            <i class="fas fa-unlock-alt"></i> Access Here
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PACKAGE 1 MODAL -->
+  <div id="package1Modal" class="modal-overlay" onclick="closeModal('package1Modal')">
+    <div class="modal-box" onclick="event.stopPropagation()">
+      <button class="modal-close" onclick="closeModal('package1Modal')"><i class="fas fa-times"></i></button>
+      <h2 class="modal-title"><i class="fas fa-layer-group"></i> Package 1 Contents</h2>
+      <div class="modal-grid">
+        <a href="https://drive.google.com/file/d/1_JRc-BOKqGsNOdtftflQagm44Jr5wgZ0/view?usp=drivesdk" target="_blank" class="modal-item">
+          <i class="fas fa-laptop-code"></i><span>Software</span>
+        </a>
+        <a href="https://drive.google.com/file/d/1dt_V46WPw8k45fTMyq5fswj7EECCvzgg/view?usp=drive_link" target="_blank" class="modal-item">
+          <i class="fas fa-microphone"></i><span>Karaoke</span>
+        </a>
+        <a href="https://drive.google.com/file/d/16cPCmKYaMCeIyaf_D7VW1lXUDMAwC_pv/view" target="_blank" class="modal-item">
+          <i class="fab fa-android"></i><span>Android Games (Modded)</span>
+        </a>
+        <a href="https://drive.google.com/file/d/1uC3aGSX1HJEunqvMz-Z40aQoCP5w8fyq/view?usp=drive_link" target="_blank" class="modal-item">
+          <i class="fas fa-dragon"></i><span>Anime Collection</span>
+        </a>
+        <a href="https://drive.google.com/file/d/1mr-1w9uNlFstGxb8ueRwLdbPsQ1J4WiR/view?usp=drive_link" target="_blank" class="modal-item">
+          <i class="fas fa-gamepad"></i><span>PC Games</span>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1MOppV0ro4yNpGzzmjmqyJzCwmY_LGIyp" target="_blank" class="modal-item">
+          <i class="fas fa-home"></i><span>Game House &amp; Popcap Games</span>
+        </a>
+        <a href="https://drive.google.com/drive/folders/1nylHAkCHfSpb4JRLBP3MMOtELhnCVmeY?usp=drive_link" target="_blank" class="modal-item">
+          <i class="fas fa-mobile-alt"></i><span>Android Apps (Modded)</span>
+        </a>
+        <div class="modal-item-group">
+          <span class="modal-group-label"><i class="fas fa-book-open"></i> Ebook Collection</span>
+          <a href="https://drive.google.com/drive/folders/1zPntbGxQS6_Y-0nCX19LGyGz0_1qhcEL" target="_blank" class="modal-sub-btn">Collection 1</a>
+          <a href="https://drive.google.com/drive/folders/1o-jPrqiGdIwWsDElkdOuv2cKiXlW3lC4" target="_blank" class="modal-sub-btn">Collection 2</a>
+        </div>
+        <div class="modal-item-group">
+          <span class="modal-group-label"><i class="fas fa-film"></i> Movies Collection</span>
+          <a href="https://t.me/elcdmovies" target="_blank" class="modal-sub-btn">Telegram</a>
+          <a href="https://drive.google.com/drive/u/0/folders/1QWwFehFoUWX1BqASXrZ_vLAEv7ZXkQaZ" target="_blank" class="modal-sub-btn">Google Drive</a>
+        </div>
+        <a href="https://drive.google.com/file/d/11vcBRY4BvYadQ-4obNiVMxF05NRCpANw/view?usp=drive_link" target="_blank" class="modal-item">
+          <i class="fas fa-graduation-cap"></i><span>ELCD Ultimate Courses</span>
+        </a>
+        <a href="https://drive.google.com/file/d/1woNwfcUe_GZ36OIXxpKvW7qCwz0Y1c_l/view?usp=drive_link" target="_blank" class="modal-item">
+          <i class="fas fa-paint-brush"></i><span>Editing Assets &amp; Templates</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- VIP ROOM SECTION -->
+  <section id="vip" class="section vip-section">
+    <div class="vip-inner">
+      <div class="vip-crown"><i class="fas fa-crown"></i></div>
+      <h2 class="section-title">VIP <span class="gradient-text">Room</span></h2>
+      <p class="vip-desc">
+        The exclusive VIP Room is separate from all other packages. It contains <strong>unique and high-value digital content</strong> with <strong>higher profit potential</strong> — perfect for serious sellers and collectors.
+      </p>
+      <div class="vip-features">
+        <div class="vip-feat"><i class="fas fa-star"></i> Exclusive Content</div>
+        <div class="vip-feat"><i class="fas fa-gem"></i> High Value Assets</div>
+        <div class="vip-feat"><i class="fas fa-lock-open"></i> Lifetime Access</div>
+        <div class="vip-feat"><i class="fas fa-chart-line"></i> Higher Profit Potential</div>
+      </div>
+      <a href="https://elcdnewsoftware.my.canva.site/elcdviproom" target="_blank" class="btn btn-vip">
+        <i class="fas fa-door-open"></i> Enter VIP Room
+      </a>
+    </div>
+  </section>
+
+  <!-- RESELLER SECTION -->
+  <section id="reseller" class="section reseller-section">
+    <div class="reseller-inner">
+      <div class="reseller-icon"><i class="fas fa-handshake"></i></div>
+      <h2 class="section-title">Become a <span class="gradient-text">Reseller</span></h2>
+      <p class="reseller-desc">
+        Want to earn extra income? Join our Reseller program and start selling our digital products with your own pricing!
+      </p>
+      <div class="reseller-perks">
+        <div class="perk-card"><i class="fas fa-dollar-sign"></i><span>Great Commissions</span></div>
+        <div class="perk-card"><i class="fas fa-infinity"></i><span>Unlimited Earning</span></div>
+        <div class="perk-card"><i class="fas fa-headset"></i><span>Full Support</span></div>
+        <div class="perk-card"><i class="fas fa-rocket"></i><span>Easy Start</span></div>
+      </div>
+      <a href="https://elijahskamotechips.my.canva.site/plush" target="_blank" class="btn btn-primary">
+        <i class="fas fa-user-plus"></i> Reseller Information
+      </a>
+    </div>
+  </section>
+
+  <!-- FAQ SECTION -->
+  <section id="faq" class="section faq-section">
+    <div class="section-header">
+      <h2 class="section-title">Common <span class="gradient-text">Questions</span></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Bakit mura? Sa dami nito, bakit ang mura lang?</span>
+          <i class="fas fa-chevron-down faq-icon"></i>
+        </button>
+        <div class="faq-answer">
+          <p>As a graphic artist and video editor, I am pleased to present my personal collection. I have chosen to offer these items at an affordable price, catering especially to those seeking cost-effective solutions.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Hindi ba ito scam? Sulit ba ang pera ko dito?</span>
+          <i class="fas fa-chevron-down faq-icon"></i>
+        </button>
+        <div class="faq-answer">
+          <p>As an individual involved in graphic arts and video editing, I have curated a personal collection of items that I believe can be beneficial to you as well. Understanding the needs of fellow artists like us, I am confident that these resources could be of significant assistance.</p>
+        </div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-question" onclick="toggleFaq(this)">
+          <span>Sigurado bang lifetime access ito?</span>
+          <i class="fas fa-chevron-down faq-icon"></i>
+        </button>
+        <div class="faq-answer">
+          <p>This fantastic collection comes with a golden ticket — lifetime access! You'll never miss out on any new additions, and hey, next time I'll even timestamp those fresh finds! 😉</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PAYMENT SECTION -->
+  <section id="payment" class="section payment-section">
+    <div class="section-header">
+      <h2 class="section-title">Mode of <span class="gradient-text">Payment</span></h2>
+      <p class="section-sub">Choose your preferred payment method</p>
+    </div>
+    <div class="payment-grid">
+      <div class="payment-card">
+        <div class="payment-logo gcash"><i class="fas fa-mobile-alt"></i></div>
+        <h3>GCash</h3>
+        <p class="payment-number">0956 367 0965</p>
+        <p class="payment-name">Erwin S.</p>
+        <button class="btn btn-outline btn-copy" onclick="copyText('09563670965', this)">
+          <i class="fas fa-copy"></i> Copy Number
+        </button>
+      </div>
+      <div class="payment-card">
+        <div class="payment-logo maya"><i class="fas fa-wallet"></i></div>
+        <h3>Maya</h3>
+        <p class="payment-number">0956 367 0965</p>
+        <p class="payment-name">Erwin S.</p>
+        <button class="btn btn-outline btn-copy" onclick="copyText('09563670965', this)">
+          <i class="fas fa-copy"></i> Copy Number
+        </button>
+      </div>
+      <div class="payment-card">
+        <div class="payment-logo gotyme"><i class="fas fa-piggy-bank"></i></div>
+        <h3>GoTyme</h3>
+        <p class="payment-number">1157 212 9976</p>
+        <p class="payment-name">Erwin S.</p>
+        <button class="btn btn-outline btn-copy" onclick="copyText('11572129976', this)">
+          <i class="fas fa-copy"></i> Copy Number
+        </button>
+      </div>
+      <div class="payment-card">
+        <div class="payment-logo metrobank"><i class="fas fa-university"></i></div>
+        <h3>Metrobank</h3>
+        <p class="payment-number">763-076-965-065</p>
+        <p class="payment-name">Erwin S.</p>
+        <button class="btn btn-outline btn-copy" onclick="copyText('763076965065', this)">
+          <i class="fas fa-copy"></i> Copy Number
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT FORM SECTION -->
+  <section id="contact" class="section contact-section">
+    <div class="section-header">
+      <h2 class="section-title">Get In <span class="gradient-text">Touch</span></h2>
+      <p class="section-sub">Leave your details and we'll get back to you as soon as possible!</p>
+    </div>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fab fa-facebook-f"></i></div>
+          <div>
+            <p class="contact-info-label">Facebook Page</p>
+            <a href="https://www.facebook.com/share/129pTHh8URj/" target="_blank" class="contact-info-value">EL Creative Design</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fab fa-telegram-plane"></i></div>
+          <div>
+            <p class="contact-info-label">Telegram</p>
+            <a href="https://t.me/elcdmovies" target="_blank" class="contact-info-value">@elcdmovies</a>
+          </div>
+        </div>
+        <div class="contact-info-item">
+          <div class="contact-info-icon"><i class="fas fa-mobile-alt"></i></div>
+          <div>
+            <p class="contact-info-label">GCash / Maya</p>
+            <p class="contact-info-value">0956 367 0965</p>
+          </div>
+        </div>
+        <div class="contact-tagline">
+          <i class="fas fa-bolt"></i>
+          <span>Fast response guaranteed! We usually reply within <strong>24 hours.</strong></span>
+        </div>
+      </div>
+      <div class="contact-form-card">
+        <div class="form-status" id="formStatus"></div>
+        <div class="form-group">
+          <label for="contact-name"><i class="fas fa-user"></i> Full Name</label>
+          <input type="text" id="contact-name" placeholder="Enter your full name" autocomplete="name" />
+          <span class="field-error" id="err-name"></span>
+        </div>
+        <div class="form-group">
+          <label for="contact-email"><i class="fas fa-envelope"></i> Email Address</label>
+          <input type="email" id="contact-email" placeholder="Enter your email address" autocomplete="email" />
+          <span class="field-error" id="err-email"></span>
+        </div>
+        <div class="form-group">
+          <label for="contact-phone"><i class="fas fa-phone"></i> Contact Number</label>
+          <input type="tel" id="contact-phone" placeholder="e.g. 09XX XXX XXXX" autocomplete="tel" />
+          <span class="field-error" id="err-phone"></span>
+        </div>
+        <div class="form-group">
+          <label for="contact-message"><i class="fas fa-comment-dots"></i> Message <span class="optional">(optional)</span></label>
+          <textarea id="contact-message" rows="3" placeholder="What package are you interested in?"></textarea>
+        </div>
+        <button class="btn btn-primary btn-full btn-submit" id="submitBtn" onclick="submitContactForm()">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+        <p class="form-note"><i class="fas fa-lock"></i> Your information is safe and will never be shared.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-logo">
+        <img src="logo.png" alt="EL Creative Design" />
+        <span>EL Creative Design</span>
+      </div>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#packages">Packages</a>
+        <a href="#vip">VIP Room</a>
+        <a href="#reseller">Reseller</a>
+        <a href="#faq">FAQ</a>
+        <a href="#payment">Payment</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-social">
+        <a href="https://www.facebook.com/share/129pTHh8URj/" target="_blank" class="social-btn">
+          <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://t.me/elcdmovies" target="_blank" class="social-btn">
+          <i class="fab fa-telegram-plane"></i>
+        </a>
+      </div>
+      <p class="footer-copy">&copy; 2024 EL Creative Design. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <!-- BACK TO TOP -->
+  <button id="backToTop" onclick="scrollToTop()" title="Back to Top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toast" class="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
